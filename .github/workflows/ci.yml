@@ -192,7 +192,7 @@ jobs:
 
       # アップロードアーティファクト（バイナリ保存）
       - name: Upload CLI binary
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: cmdrun-${{ matrix.os }}
           path: |
@@ -305,7 +305,7 @@ jobs:
           name: codecov-cmdrun
 
       - name: Archive coverage report
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: coverage-report
           path: coverage/
